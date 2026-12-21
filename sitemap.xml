@@ -2,56 +2,167 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://airbnb-clean.vercel.app/</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-21</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://airbnb-clean.vercel.app/guide.html</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://airbnb-clean.vercel.app/about.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://airbnb-clean.vercel.app/type-basic.html</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>yearly</changefreq>
+    <loc>https://airbnb-clean.vercel.app/articles.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/bathroom.html</loc>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://airbnb-clean.vercel.app/type-laundry.html</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>yearly</changefreq>
+    <loc>https://airbnb-clean.vercel.app/bedding.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/calculator.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/checklist.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/compare-jobs.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/contact.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/contract.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/damage-lost.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/data-method.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/glossary.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/guide.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/income-plan.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/kitchen-trash.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/message-templates.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/minimum-wage.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/mistakes.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/photo-report.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/privacy.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/rate-history.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/region-busan.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/region-chungbuk.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/region-seoul.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/safety.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/scam-guide.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/tax-33.html</loc>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://airbnb-clean.vercel.app/type-amenity.html</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>yearly</changefreq>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/type-basic.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://airbnb-clean.vercel.app/type-laundry.html</loc>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://airbnb-clean.vercel.app/type-livein.html</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>yearly</changefreq>
+    <lastmod>2026-12-21</lastmod>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://airbnb-clean.vercel.app/about.html</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://airbnb-clean.vercel.app/contact.html</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://airbnb-clean.vercel.app/privacy.html</loc>
-    <lastmod>2026-11-19</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
+    <loc>https://airbnb-clean.vercel.app/worker-status.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.6</priority>
   </url>
 </urlset>

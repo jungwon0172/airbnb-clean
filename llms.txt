@@ -1,16 +1,55 @@
 # 청소 알바 근무일지
 
-> 에어비앤비 숙소 청소 알바의 지역별 시세, 업무 유형별 상세, 지원 요령을 실제 공고 기록을 바탕으로 정리한 한국어 정보 사이트입니다. 구인·구직 중개나 지원 접수는 하지 않으며, 수치는 특정 시점 공고 기준의 참고용입니다. 최종 수정: 2026-11-19.
+> 에어비앤비 숙소 청소 알바의 지역별 시세, 업무 유형별 상세, 최저임금·근로자성·세금, 청소 요령과 안전 수칙을 실제 공고 기록과 공식 자료를 바탕으로 정리한 한국어 정보 사이트입니다. 구인·구직 중개나 지원 접수는 하지 않으며, 수치는 특정 시점 공고 기준의 참고용입니다. 최종 수정: 2026-12-21.
 
 ## 핵심 페이지
-- [에어비앤비 청소 알바 시세 총정리](https://airbnb-clean.vercel.app/): 지역별 시세표, 업무 유형 요약, FAQ
-- [당근·동네알바 청소 알바 잘 찾는 법](https://airbnb-clean.vercel.app/guide.html): 검색 키워드, 알림 설정, 지원·안전 요령
+- [에어비앤비 청소 알바 시세 총정리](https://airbnb-clean.vercel.app/): 지역별 시세표(시급 환산·최저임금 판정), 업무 유형, FAQ
+- [시급 환산 계산기](https://airbnb-clean.vercel.app/calculator.html): 건당·시급·월급을 2027년 최저임금 10,700원과 비교
+- [전체 글 모음](https://airbnb-clean.vercel.app/articles.html)
 
-## 업무 유형별 상세
-- [기본형 · 턴오버 청소](https://airbnb-clean.vercel.app/type-basic.html): 세부 업무 순서, 준비물, 팁
-- [세탁 동반형](https://airbnb-clean.vercel.app/type-laundry.html): 세탁·건조 포함 업무, 비용 확인 사항
-- [비품 보충형](https://airbnb-clean.vercel.app/type-amenity.html): 어매니티·생필품 보충 업무
-- [거주형](https://airbnb-clean.vercel.app/type-livein.html): 월세 연동 청소 업무의 계약 확인 사항
+## 업무 유형
+- [기본형 · 턴오버 청소](https://airbnb-clean.vercel.app/type-basic.html): 체크아웃 후 턴오버 청소 순서·준비물·단가 계산 예시
+- [세탁 동반형](https://airbnb-clean.vercel.app/type-laundry.html): 세탁·건조 포함 업무, 빨래방 비용을 넣은 실제 시급
+- [비품 보충형](https://airbnb-clean.vercel.app/type-amenity.html): 비품 기준표 만들기와 재고 보고 요령
+- [거주형](https://airbnb-clean.vercel.app/type-livein.html): 월세 할인·보증금·해지 조건 등 계약 위험
+
+## 시세
+- [시세 갱신 이력](https://airbnb-clean.vercel.app/rate-history.html): 청소 알바 근무일지 시세표의 분기별 갱신 이력입니다
+- [시세 수집 기준과기록 방법](https://airbnb-clean.vercel.app/data-method.html): 청소 알바 근무일지의 시세표를 어떤 공고에서, 어떤 기준으로 기록하고 시급으로 환산하는지, 제외하는 공고와 한계까지 공개합니다
+- [서울 청소 알바 시세구별 상세](https://airbnb-clean.vercel.app/region-seoul.html): 서울 에어비앤비 청소 알바 공고 7건을 구별로 정리했습니다
+- [부산 청소 알바 시세와알아둘 점](https://airbnb-clean.vercel.app/region-busan.html): 부산 부산진구 전포동 3룸 숙소 청소 공고 기록(3시간 22,000원)의 시급 환산과 최저임금 판정, 부산에서 숙소 청소 알바
+- [청주·지방 숙소 청소월급형 따져보기](https://airbnb-clean.vercel.app/region-chungbuk.html): 충북 청주 에어비앤비·펜션 다인실 청소 월급 110만원(하루 4~4
+
+## 돈·계약
+- [2027 최저임금으로청소 알바 단가 판단하기](https://airbnb-clean.vercel.app/minimum-wage.html): 2027년 최저임금 시간당 10,700원 기준으로 건당 청소 알바 단가를 시급으로 바꿔 판단하는 법, 주휴수당, 이동·세탁 시
+- [청소 알바,근로자일까 프리랜서일까](https://airbnb-clean.vercel.app/worker-status.html): 에어비앤비 청소 알바가 근로자인지 프리랜서(도급)인지 가르는 판단 기준과 근로자일 때 받을 수 있는 보호(최저임금·주휴수당·산
+- [3.3% 떼는 청소 알바와5월 종합소득세](https://airbnb-clean.vercel.app/tax-33.html): 청소 알바 급여에서 떼는 3
+- [근로계약서와 구두 약속,꼭 남겨야 할 것](https://airbnb-clean.vercel.app/contract.html): 숙소 청소 알바를 시작할 때 근로계약서에 들어가야 할 항목, 계약서를 안 쓰는 개인 호스트와 조건을 남기는 방법, 범위·취소·
+- [청소 알바로월 수입 설계하기](https://airbnb-clean.vercel.app/income-plan.html): 에어비앤비 청소 알바를 주 몇 건 하면 한 달에 얼마인지, 숙소를 묶어 동선을 줄이는 법, 성수기·비수기 변동, 3
+
+## 일 잘하기
+- [당근·동네알바에서 청소 알바 빠르게 찾는 법](https://airbnb-clean.vercel.app/guide.html): 검색 키워드, 알림, 지원 메시지, 플랫폼 비교
+- [호스트에게 보내는메시지 템플릿 모음](https://airbnb-clean.vercel.app/message-templates.html): 숙소 청소 알바 지원 메시지, 첫 방문 전 범위 확인, 단가 협의, 일정 변경, 파손 보고, 완료 보고, 정산 요청까지 바로 
+- [첫 근무체크리스트](https://airbnb-clean.vercel.app/checklist.html): 숙소 청소 첫 근무 전날부터 도착, 청소, 마무리, 떠나기 전까지 단계별로 체크할 항목을 정리한 인쇄용 체크리스트와 근무 기록
+- [첫 근무 실수 사례12가지](https://airbnb-clean.vercel.app/mistakes.html): 에어비앤비 청소 알바 첫 근무에서 자주 나오는 실수 12가지(머리카락, 분실물, 비품 위치, 쓰레기 배출, 문 잠금 등)와 호
+- [완료 보고 사진찍는 법](https://airbnb-clean.vercel.app/photo-report.html): 에어비앤비 청소 알바 완료 보고 사진을 어떤 구도와 순서로 찍어야 하는지, 도착 사진과 비교하는 법, 게스트 개인정보가 찍히지
+
+## 청소 기술
+- [숙소 화장실 청소 순서와물때·곰팡이 제거](https://airbnb-clean.vercel.app/bathroom.html): 에어비앤비 턴오버 청소에서 시간이 가장 많이 드는 화장실을 순서대로 빠르게 끝내는 법, 물때·곰팡이·배수구 머리카락 처리, 세
+- [침구 세팅빠르고 깔끔하게](https://airbnb-clean.vercel.app/bedding.html): 에어비앤비 청소 알바에서 시간이 오래 걸리는 침구 세팅을 빠르게 하는 순서, 이불커버 쉽게 씌우는 법, 호텔식 시트 모서리, 
+- [주방 정리와쓰레기 분리배출](https://airbnb-clean.vercel.app/kitchen-trash.html): 에어비앤비 청소 알바의 주방 정리 순서(설거지, 조리대, 냉장고, 전자레인지)와 종량제 봉투·음식물 쓰레기·재활용 분리배출 방
+
+## 안전
+- [사기·위험 공고판별법](https://airbnb-clean.vercel.app/scam-guide.html): 숙소 청소 알바 공고에서 자주 보이는 사기 패턴(선입금, 통장 대여, 외부 메신저 유도, 고액 미끼)과 위험 신호, 당했을 때
+- [파손·분실물 발견했을 때대처 순서](https://airbnb-clean.vercel.app/damage-lost.html): 에어비앤비 청소 중 이미 있던 파손, 청소 중 실수로 생긴 파손, 게스트 분실물, 위험물을 발견했을 때 단계별 대처와 배상 요
+- [세제 혼합 위험과몸 보호 수칙](https://airbnb-clean.vercel.app/safety.html): 락스와 산성 세제를 섞으면 생기는 염소가스 위험, 세제별 성분 확인법, 장갑·환기 원칙, 허리·무릎·손목 보호, 혼자 일하는 
+
+## 비교·용어
+- [에어비앤비 청소와다른 청소 알바 비교](https://airbnb-clean.vercel.app/compare-jobs.html): 에어비앤비 숙소 청소 알바와 모텔 객실 정비, 펜션 청소, 게스트하우스 스탭, 오피스·입주 청소의 업무 강도, 일정, 지급 방
+- [숙소 청소 알바용어 사전](https://airbnb-clean.vercel.app/glossary.html): 에어비앤비 청소 알바 공고와 호스트 메시지에 자주 나오는 턴오버, 배딩, 어매니티, 린넨, 레이트 체크아웃, 구연산·과탄산소다
+
+## 도구
+- [시급 환산 계산기](https://airbnb-clean.vercel.app/calculator.html): 건당 금액, 청소 시간, 이동·세탁 시간, 본인 부담 비용을 넣으면 실제 시급과 2027년 최저임금(10,700원) 비교, 최
 
 ## 사이트 정보
 - [사이트 소개](https://airbnb-clean.vercel.app/about.html)

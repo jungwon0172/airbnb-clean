@@ -4,15 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="naver-site-verification" content="5937a1cbb79c927782fd05dd93646f5d31fc7a2b" />
-<meta name="last-modified" content="2026-11-19">
-<meta name="robots" content="index, follow">
+<meta name="google-adsense-account" content="ca-pub-2557338953436433">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Mono:wght@500&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=20261221">
 <title>거주형 에어비앤비 청소 알바 계약 확인 사항 | 청소 알바 근무일지</title>
 <meta name="description" content="숙소에 거주하며 청소를 맡는 거주형 에어비앤비 청소 알바의 월세 할인·활동비·계약서·해지 조건 확인 사항을 정리했습니다.">
 <link rel="canonical" href="https://airbnb-clean.vercel.app/type-livein.html">
-<meta property="og:type" content="website">
+<meta property="og:type" content="article">
 <meta property="og:title" content="거주형 에어비앤비 청소 알바 계약 확인 사항 | 청소 알바 근무일지">
 <meta property="og:description" content="숙소에 거주하며 청소를 맡는 거주형 에어비앤비 청소 알바의 월세 할인·활동비·계약서·해지 조건 확인 사항을 정리했습니다.">
 <meta property="og:locale" content="ko_KR">
@@ -26,465 +28,99 @@
 <meta name="twitter:title" content="거주형 에어비앤비 청소 알바 계약 확인 사항 | 청소 알바 근무일지">
 <meta name="twitter:description" content="숙소에 거주하며 청소를 맡는 거주형 에어비앤비 청소 알바의 월세 할인·활동비·계약서·해지 조건 확인 사항을 정리했습니다.">
 <meta name="twitter:image" content="https://airbnb-clean.vercel.app/og-image.png">
-<meta name="theme-color" content="#F6F2E9">
+<meta name="theme-color" content="#F6F2E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1E2828" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<style>
-  :root{
-    --paper: #F6F2E9;
-    --paper-deep: #EFE8D8;
-    --ink: #2B3A3A;
-    --ink-soft: #4C5F5C;
-    --brass: #B08A2E;
-    --brass-deep: #8C6C1F;
-    --sage: #7C8F82;
-    --stamp-red: #A8422F;
-    --line: #D8CFB8;
-    --card: #FFFDF7;
-  }
-  *{ box-sizing:border-box; }
-  html{ scroll-behavior:smooth; }
-  body{
-    margin:0;
-    background:var(--paper);
-    color:var(--ink);
-    font-family:'Noto Sans KR', sans-serif;
-    line-height:1.6;
-    background-image:
-      repeating-linear-gradient(0deg, transparent, transparent 34px, rgba(43,58,58,0.035) 35px);
-  }
-  .mono{ font-family:'IBM Plex Mono', monospace; }
-  .serif{ font-family:'Gowun Batang', serif; }
-
-  .wrap{ max-width:920px; margin:0 auto; padding:0 24px; }
-
-  /* HEADER */
-  header.hero{
-    border-bottom:2px solid var(--ink);
-    padding:56px 0 40px;
-    position:relative;
-  }
-  .eyebrow{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12.5px;
-    letter-spacing:.14em;
-    color:var(--brass-deep);
-    text-transform:uppercase;
-    display:flex;
-    align-items:center;
-    gap:10px;
-    margin-bottom:18px;
-  }
-  .eyebrow::before{
-    content:"";
-    width:8px;height:8px;
-    background:var(--stamp-red);
-    border-radius:50%;
-    display:inline-block;
-  }
-  h1{
-    font-family:'Gowun Batang', serif;
-    font-size:clamp(32px, 5vw, 50px);
-    line-height:1.25;
-    margin:0 0 18px;
-    font-weight:700;
-  }
-  .hero-sub{
-    max-width:560px;
-    color:var(--ink-soft);
-    font-size:16px;
-    margin-bottom:28px;
-  }
-  .stamp{
-    position:absolute;
-    bottom:44px; right:24px;
-    width:104px; height:104px;
-    border:2.5px solid var(--stamp-red);
-    border-radius:50%;
-    color:var(--stamp-red);
-    display:flex; align-items:center; justify-content:center;
-    text-align:center;
-    transform:rotate(-11deg);
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    font-weight:600;
-    letter-spacing:.06em;
-    line-height:1.35;
-    opacity:.82;
-  }
-  @media (max-width:640px){ .stamp{ display:none; } }
-
-  .meta-row{
-    display:flex; flex-wrap:wrap; gap:10px;
-  }
-  .tag{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    border:1px solid var(--line);
-    background:var(--card);
-    padding:6px 12px;
-    border-radius:2px;
-    color:var(--ink-soft);
-  }
-
-  section{ padding:52px 0; border-bottom:1px solid var(--line); }
-  section:last-of-type{ border-bottom:none; }
-
-  .section-head{
-    display:flex;
-    align-items:baseline;
-    gap:14px;
-    margin-bottom:8px;
-  }
-  .index-no{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:13px;
-    color:var(--brass-deep);
-    border:1px solid var(--brass-deep);
-    padding:2px 8px;
-  }
-  h2{
-    font-family:'Gowun Batang', serif;
-    font-size:26px;
-    margin:0;
-  }
-  .section-note{
-    color:var(--ink-soft);
-    font-size:14.5px;
-    margin:10px 0 28px;
-    max-width:640px;
-  }
-
-  /* RATE LEDGER TABLE */
-  .ledger{
-    width:100%;
-    border-collapse:collapse;
-    background:var(--card);
-    border:1px solid var(--line);
-  }
-  .ledger th, .ledger td{
-    padding:14px 16px;
-    text-align:left;
-    border-bottom:1px solid var(--line);
-    font-size:14.5px;
-  }
-  .ledger th{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11.5px;
-    letter-spacing:.08em;
-    text-transform:uppercase;
-    color:var(--ink-soft);
-    background:var(--paper-deep);
-  }
-  .ledger tr:last-child td{ border-bottom:none; }
-  .ledger td.amt{
-    font-family:'IBM Plex Mono', monospace;
-    font-weight:600;
-    color:var(--brass-deep);
-    white-space:nowrap;
-  }
-  .ledger td.region{ font-weight:600; }
-  .ledger tr:hover{ background:#FBF7EC; }
-
-  /* JOB TICKET CARDS */
-  .tickets{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:18px;
-  }
-  @media (max-width:640px){ .tickets{ grid-template-columns:1fr; } }
-  .ticket{
-    background:var(--card);
-    border:1px solid var(--line);
-    border-left:4px solid var(--sage);
-    padding:20px 20px 18px;
-    position:relative;
-    display:block;
-    text-decoration:none;
-    color:var(--ink);
-    transition:transform .15s ease, box-shadow .15s ease, border-left-color .15s ease;
-  }
-  .ticket:hover{
-    transform:translateY(-2px);
-    box-shadow:0 4px 14px rgba(43,58,58,0.08);
-    border-left-color:var(--brass);
-  }
-  .ticket h3::after{
-    content:" →";
-    color:var(--brass-deep);
-    font-family:'IBM Plex Mono', monospace;
-    font-size:14px;
-  }
-  .ticket::after{
-    content:"";
-    position:absolute;
-    left:-1px; bottom:-1px;
-    width:calc(100% + 2px);
-    height:0;
-    border-bottom:1.5px dashed var(--line);
-  }
-  .ticket h3{
-    font-family:'Gowun Batang', serif;
-    font-size:18px;
-    margin:0 0 8px;
-  }
-  .ticket p{
-    font-size:13.8px;
-    color:var(--ink-soft);
-    margin:0 0 12px;
-  }
-  .ticket-foot{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12.5px;
-    color:var(--brass-deep);
-    border-top:1px dotted var(--line);
-    padding-top:10px;
-  }
-
-  /* TIPS */
-  .tip-list{
-    counter-reset:tip;
-    display:flex;
-    flex-direction:column;
-    gap:0;
-  }
-  .tip{
-    counter-increment:tip;
-    display:grid;
-    grid-template-columns:44px 1fr;
-    gap:16px;
-    padding:18px 0;
-    border-bottom:1px solid var(--line);
-  }
-  .tip:last-child{ border-bottom:none; }
-  .tip::before{
-    content:counter(tip, decimal-leading-zero);
-    font-family:'IBM Plex Mono', monospace;
-    color:var(--brass);
-    font-size:15px;
-    padding-top:2px;
-  }
-  .tip h3{
-    margin:0 0 4px;
-    font-size:15.5px;
-    font-weight:600;
-  }
-  .tip p{
-    margin:0;
-    font-size:14px;
-    color:var(--ink-soft);
-  }
-
-  /* OUTBOUND */
-  .outbound{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:16px;
-  }
-  @media (max-width:640px){ .outbound{ grid-template-columns:1fr; } }
-  .out-card{
-    display:block;
-    background:var(--ink);
-    color:var(--paper);
-    text-decoration:none;
-    padding:22px 22px;
-    border-radius:2px;
-    transition:transform .15s ease, background .15s ease;
-  }
-  .out-card:hover{ transform:translateY(-2px); background:#243230; }
-  .out-card .name{
-    font-family:'Gowun Batang', serif;
-    font-size:19px;
-    margin-bottom:6px;
-  }
-  .out-card .desc{
-    font-size:13px;
-    color:#C9D6D1;
-  }
-  .out-card .arrow{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    color:var(--brass);
-    margin-top:14px;
-    display:inline-block;
-  }
-
-  .disclaimer{
-    background:var(--paper-deep);
-    border:1px solid var(--line);
-    padding:18px 20px;
-    font-size:13px;
-    color:var(--ink-soft);
-    margin-top:24px;
-  }
-  .disclaimer strong{ color:var(--ink); }
-
-  footer{
-    padding:36px 0 60px;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    color:var(--ink-soft);
-    display:flex;
-    justify-content:space-between;
-    flex-wrap:wrap;
-    gap:10px;
-  }
-  footer nav a{
-    color:var(--ink-soft);
-    margin-left:14px;
-    text-decoration:none;
-    border-bottom:1px dotted var(--line);
-  }
-  footer nav a:first-child{ margin-left:0; }
-  footer nav a:hover{ color:var(--brass-deep); }
-
-  .sitenav{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:16px 0;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12.5px;
-  }
-  .sitenav .brand{
-    color:var(--ink);
-    text-decoration:none;
-    font-weight:600;
-    letter-spacing:.02em;
-  }
-  .sitenav .links a{
-    color:var(--ink-soft);
-    text-decoration:none;
-    margin-left:18px;
-  }
-  .sitenav .links a:hover{ color:var(--brass-deep); }
-
-  .ad-slot{
-    margin:8px 0 0;
-    padding:8px;
-    border:1px dashed var(--line);
-    text-align:center;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px;
-    color:var(--ink-soft);
-    background:var(--paper-deep);
-    max-height:100px;
-    min-height:60px;
-    overflow:hidden;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-  }
-  .ad-slot ins{ max-height:84px; }
-
-  .faq{
-    display:flex;
-    flex-direction:column;
-    gap:0;
-  }
-  .faq-item{
-    border-bottom:1px solid var(--line);
-    padding:16px 0;
-  }
-  .faq-item:last-child{ border-bottom:none; }
-  .faq-item h3{
-    margin:0 0 6px;
-    font-size:15px;
-    font-family:'Gowun Batang', serif;
-  }
-  .faq-item p{
-    margin:0;
-    font-size:14px;
-    color:var(--ink-soft);
-  }
-
-  /* SEO-LAYOUT */
-  .sitenav .left{ display:flex; align-items:baseline; gap:18px; flex-wrap:wrap; }
-  .sitenav .left .sub{ color:var(--ink-soft); text-decoration:none; }
-  .sitenav .left .sub:hover{ color:var(--brass-deep); }
-  .crumbs{ font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--ink-soft); padding:2px 0 0; }
-  .crumbs a{ color:var(--ink-soft); text-decoration:none; border-bottom:1px dotted var(--line); }
-  .crumbs a:hover{ color:var(--brass-deep); }
-  .crumbs span{ margin:0 8px; color:var(--brass); }
-  .related{ margin-top:36px; padding-top:24px; border-top:1px solid var(--line); }
-  .related h2{ font-size:20px; margin:0 0 14px; }
-  .related ul{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-  .related a{ display:block; padding:12px 14px; background:var(--card); border:1px solid var(--line);
-    border-left:3px solid var(--sage); color:var(--ink); text-decoration:none; font-size:14px; }
-  .related a:hover{ border-left-color:var(--brass); }
-  @media (max-width:640px){ .related ul{ grid-template-columns:1fr; } }
-  .sitenav{ align-items:flex-start; gap:14px; }
-  .sitenav .links{ white-space:nowrap; flex-shrink:0; }
-  .sitenav .links a{ white-space:nowrap; }
-  @media (max-width:480px){ .sitenav .links a{ margin-left:12px; } .sitenav .left{ gap:4px 14px; } }
-  /* /SEO-LAYOUT */
-</style>
-
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2557338953436433" crossorigin="anonymous"></script>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://airbnb-clean.vercel.app/#org",
+   "name": "청소 알바 근무일지",
+   "url": "https://airbnb-clean.vercel.app/",
+   "email": "yjw2172@naver.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://airbnb-clean.vercel.app/apple-touch-icon.png"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://airbnb-clean.vercel.app/about.html#editor",
+   "name": "청소 알바 근무일지 운영자",
+   "url": "https://airbnb-clean.vercel.app/about.html"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://airbnb-clean.vercel.app/type-livein.html#main",
+   "headline": "거주형 (특수 케이스)",
+   "description": "숙소에 거주하며 청소를 맡는 거주형 에어비앤비 청소 알바의 월세 할인·활동비·계약서·해지 조건 확인 사항을 정리했습니다.",
+   "inLanguage": "ko-KR",
+   "url": "https://airbnb-clean.vercel.app/type-livein.html",
+   "datePublished": "2026-11-19",
+   "dateModified": "2026-12-21",
+   "mainEntityOfPage": "https://airbnb-clean.vercel.app/type-livein.html",
+   "author": {
+    "@type": "Person",
+    "@id": "https://airbnb-clean.vercel.app/about.html#editor",
+    "name": "청소 알바 근무일지 운영자",
+    "url": "https://airbnb-clean.vercel.app/about.html"
+   },
+   "publisher": {
+    "@id": "https://airbnb-clean.vercel.app/#org"
+   },
+   "image": [
+    "https://airbnb-clean.vercel.app/og-image.png"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
     {
-      "@type": "Organization",
-      "@id": "https://airbnb-clean.vercel.app/#org",
-      "name": "청소 알바 근무일지",
-      "url": "https://airbnb-clean.vercel.app/",
-      "email": "yjw2172@naver.com",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://airbnb-clean.vercel.app/apple-touch-icon.png"
-      }
+     "@type": "ListItem",
+     "position": 1,
+     "name": "홈",
+     "item": "https://airbnb-clean.vercel.app/"
     },
     {
-      "@type": "Article",
-      "@id": "https://airbnb-clean.vercel.app/type-livein.html#article",
-      "headline": "거주형 (특수 케이스)",
-      "description": "숙소에 거주하며 청소를 맡는 거주형 에어비앤비 청소 알바의 월세 할인·활동비·계약서·해지 조건 확인 사항을 정리했습니다.",
-      "inLanguage": "ko-KR",
-      "dateModified": "2026-11-19",
-      "mainEntityOfPage": "https://airbnb-clean.vercel.app/type-livein.html",
-      "author": {
-        "@id": "https://airbnb-clean.vercel.app/#org"
-      },
-      "publisher": {
-        "@id": "https://airbnb-clean.vercel.app/#org"
-      },
-      "image": [
-        "https://airbnb-clean.vercel.app/og-image.png"
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "홈",
-          "item": "https://airbnb-clean.vercel.app/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "거주형 (특수 케이스)",
-          "item": "https://airbnb-clean.vercel.app/type-livein.html"
-        }
-      ]
+     "@type": "ListItem",
+     "position": 2,
+     "name": "거주형",
+     "item": "https://airbnb-clean.vercel.app/type-livein.html"
     }
-  ]
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "게스트가 밤늦게 문제를 일으키면 거주자가 대응해야 하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "거주형 계약에서 가장 다툼이 많은 부분입니다. 소음 대응, 체크인 안내, 비상 연락처 역할까지 포함되는지 계약 전에 범위를 정해 두지 않으면 사실상 24시간 대기가 될 수 있습니다."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
 <body>
-
 <div class="wrap">
+  <a class="skip" href="#main">본문 바로가기</a>
   <div class="sitenav">
     <div class="left">
       <a class="brand" href="/">청소 알바 근무일지</a>
       <a class="sub" href="guide.html">알바 잘 찾는 법</a>
+      <a class="sub" href="articles.html">글 모음</a>
+      <a class="sub" href="calculator.html">시급 계산기</a>
     </div>
     <nav class="links" aria-label="사이트 메뉴">
       <a href="about.html">사이트 소개</a>
@@ -493,26 +129,30 @@
   </div>
   <nav class="crumbs" aria-label="현재 위치"><a href="/">홈</a><span>›</span>거주형</nav>
 
-  <main>
+  <main id="main">
 
-  <header class="hero" style="border-bottom:2px solid var(--ink); padding:40px 0 32px;">
+
+  <header class="hero page">
     <div class="eyebrow">업무 유형 상세 · 04</div>
-    <h1 style="font-size:clamp(28px,4vw,40px);">거주형 (특수 케이스)</h1>
+    <h1>거주형 (특수 케이스)</h1>
     <p class="hero-sub">숙소에 거주하면서 상시 청소를 담당하는 형태로, 월세 할인 등 조건이 근무와 얽혀 있어 일반 알바보다 계약 내용을 훨씬 꼼꼼히 봐야 합니다.</p>
     <div class="meta-row">
       <span class="tag">주 5회 내외</span>
       <span class="tag">월세 연동</span>
       <span class="tag">계약서 필수</span>
     </div>
+    <p class="byline">글·정리 <a href="about.html#editor">청소 알바 근무일지 운영자</a> · 최초 작성 <time datetime="2026-11-19">2026-11-19</time> · 최종 수정 <time datetime="2026-12-21">2026-12-21</time></p>
   </header>
+<nav class="toc" aria-label="이 글의 목차"><span class="toc-label">목차</span><div class="toc-links"><a href="#s1">일반적인 구조</a><a href="#s2">계약 전 반드시 확인할 것</a><a href="#s3">실전 꿀팁</a><a href="#s4">주거와 근로가 섞인 계약의 위험</a><a href="#s5">월세 할인을 시급으로 바꿔 보기</a><a href="#s6">계약서에 꼭 들어가야 할 문장</a><a href="#s7">거주형 자주 묻는 질문</a></div></nav>
 
-  <section>
+
+  <section id="s1">
     <div class="section-head"><span class="index-no">01</span><h2>일반적인 구조</h2></div>
     
-        <p class="section-note" style="max-width:680px;">보통 '월세 일부 할인 또는 면제 + 소정의 활동비'를 조건으로, 거주자가 해당 숙소(또는 인근 숙소 여러 곳)의 청소를 상시 담당하는 방식입니다. 근무일과 휴무일이 정해져 있는 경우도 있고, 예약이 들어올 때마다 유동적으로 근무하는 경우도 있습니다.</p>
+        <p class="section-note">보통 '월세 일부 할인 또는 면제 + 소정의 활동비'를 조건으로, 거주자가 해당 숙소(또는 인근 숙소 여러 곳)의 청소를 상시 담당하는 방식입니다. 근무일과 휴무일이 정해져 있는 경우도 있고, 예약이 들어올 때마다 유동적으로 근무하는 경우도 있습니다.</p>
       
   </section>
-  <section>
+  <section id="s2">
     <div class="section-head"><span class="index-no">02</span><h2>계약 전 반드시 확인할 것</h2></div>
     
         <div class="tip-list">
@@ -523,7 +163,7 @@
         </div>
       
   </section>
-  <section style="border-bottom:none;">
+  <section id="s3">
     <div class="section-head"><span class="index-no">03</span><h2>실전 꿀팁</h2></div>
     
         <div class="tip-list">
@@ -533,37 +173,54 @@
       
   </section>
 
-  <!-- related:start -->
+  
+<section id="s4"><div class="section-head"><span class="index-no">04</span><h2>주거와 근로가 섞인 계약의 위험</h2></div>
+<p class="section-note">거주형은 "집"과 "일"이 한 계약에 묶여 있다는 점이 가장 큰 위험입니다. 일을 그만두면 집도 잃을 수 있고, 집 문제로 다투면 일까지 흔들립니다. 계약 전에 아래 네 가지를 문서로 분리해 두는 것이 좋습니다.</p>
+<div class="tip-list"><div class="tip"><div><h3>보증금은 어떤 계약에 걸려 있는가</h3><p>임대차계약서에 보증금이 적혀 있다면 청소를 그만두더라도 보증금 반환은 임대차 기준으로 따져야 합니다. 반대로 "근무 조건으로 보증금 면제"처럼 구두로만 정했다면 퇴거 시점에 갑자기 보증금이나 밀린 월세를 요구받을 수 있습니다. 보증금 액수와 반환 조건은 반드시 서면으로 남기세요.</p></div></div><div class="tip"><div><h3>청소를 그만두면 언제까지 살 수 있는가</h3><p>"청소 종료 = 즉시 퇴거" 조항은 생활 기반을 한 번에 잃게 만듭니다. 최소 30일 이상의 유예 기간이나, 청소를 그만두면 할인 없는 정상 월세로 바뀌어 계속 거주할 수 있는지 등을 확인해 두면 갑작스러운 상황에 대비할 수 있습니다.</p></div></div><div class="tip"><div><h3>월세 할인분은 임금인가</h3><p>월세를 깎아 주는 대가로 일을 시킨다면, 그 할인분은 사실상 노동의 대가입니다. 할인액을 일한 시간으로 나눴을 때 최저임금에 한참 못 미치는 경우가 많으니, 아래 계산 예시처럼 숫자로 바꿔 보세요.</p></div></div><div class="tip"><div><h3>전입신고와 확정일자가 가능한가</h3><p>숙박업으로 등록된 공간은 주거용으로 전입신고가 안 되거나, 해도 보호를 받기 어려운 경우가 있습니다. 전입신고와 확정일자가 가능한지, 건물의 용도가 무엇인지 계약 전에 확인하면 보증금 보호 여부를 미리 알 수 있습니다.</p></div></div></div>
+</section>
+<section id="s5"><div class="section-head"><span class="index-no">05</span><h2>월세 할인을 시급으로 바꿔 보기</h2></div>
+<p class="section-note">| 조건 | 예시 A | 예시 B |
+| 주변 같은 방 월세 | 60만원 | 60만원 |
+| 거주형 월세 | 30만원 (30만원 할인) | 무료 (60만원 할인) |
+| 별도 활동비 | 0원 | 20만원 |
+| 월 청소 시간 | 주 5회 × 2시간 ≈ 43시간 | 주 6회 × 3시간 ≈ 78시간 |
+| 할인 + 활동비 ÷ 시간 | 약 6,980원 | 약 10,260원 |</p>
+<p class="body">금액은 계산 방법을 보여 주기 위한 예시입니다. 예시 B처럼 월세를 전부 면제받아도 일하는 시간이 길면 최저임금(2027년 10,700원)보다 낮아질 수 있습니다. 근무 시간은 한 달을 약 4.345주로 계산했습니다.</p>
+</section>
+<section id="s6"><div class="section-head"><span class="index-no">06</span><h2>계약서에 꼭 들어가야 할 문장</h2></div>
+<p class="section-note">- 청소 범위: "객실 ○개, 체크아웃 후 턴오버 청소, 세탁 포함/미포함"
+- 근무 빈도와 1회 예상 시간: "주 ○회 이내, 회당 ○시간 이내"
+- 대가: "월세 ○○만원 감면 + 활동비 ○○만원, 매월 ○일 지급"
+- 초과 근무: "약정 횟수를 넘는 청소는 건당 ○○원 별도 지급"
+- 종료: "어느 한쪽이 청소 계약을 끝내려면 ○일 전 통보, 종료 후 ○개월은 정상 월세로 거주 가능"
+- 보증금: "보증금 ○○만원, 퇴거일로부터 ○일 이내 반환"</p>
+</section>
+<section id="s7"><div class="section-head"><span class="index-no">07</span><h2>거주형 자주 묻는 질문</h2></div>
+<p class="section-note">Q: 거주형도 근로계약서를 써야 하나요?
+A: 호스트가 청소 시간과 방법을 정해 주고 그 대가로 월세 할인이나 활동비를 준다면 근로관계로 볼 여지가 큽니다. 이 경우 임대차계약서와 별도로 근로 조건을 적은 문서를 남기는 것이 안전합니다. 자세한 판단 기준은 <a href="worker-status.html">근로자성 정리</a>에 있습니다.</p>
+<div class="faq-item"><h3>게스트가 밤늦게 문제를 일으키면 거주자가 대응해야 하나요?</h3><p>거주형 계약에서 가장 다툼이 많은 부분입니다. 소음 대응, 체크인 안내, 비상 연락처 역할까지 포함되는지 계약 전에 범위를 정해 두지 않으면 사실상 24시간 대기가 될 수 있습니다.</p></div>
+</section>
+<div class="next-steps"><h2>다음 단계</h2><ul><li><a href="worker-status.html"><b>근로자인지 프리랜서인지</b><span>월세 할인이 임금인지 판단하는 기준</span></a></li><li><a href="calculator.html"><b>시급 환산 계산기</b><span>할인액·활동비를 시간으로 나눠 보기</span></a></li><li><a href="scam-guide.html"><b>사기·위험 공고 판별법</b><span>보증금·선입금 요구 패턴</span></a></li></ul></div>
   <div class="related">
     <h2>다른 업무 유형도 확인해 보세요</h2>
-    <ul>
-      <li><a href="type-basic.html">기본형 · 턴오버 청소</a></li>
-      <li><a href="type-laundry.html">세탁 동반형</a></li>
-      <li><a href="type-amenity.html">비품 보충형</a></li>
-      <li><a href="/#rates">지역별 시세 기록 보기</a></li>
-      <li><a href="guide.html">당근·동네알바에서 공고 찾는 법</a></li>
-    </ul>
+    <ul><li><a href="type-basic.html">기본형 · 턴오버 청소</a></li><li><a href="type-laundry.html">세탁 동반형</a></li><li><a href="type-amenity.html">비품 보충형</a></li><li><a href="/#rates">지역별 시세 기록 보기</a></li><li><a href="guide.html">당근·동네알바에서 공고 찾는 법</a></li></ul>
   </div>
-
-  <!-- related:end -->
-  <div style="margin-top:32px;">
-    <a href="/" style="font-family:'IBM Plex Mono', monospace; font-size:12.5px; color:var(--brass-deep); text-decoration:none; border-bottom:1px dotted var(--brass-deep);">← 전체 근무일지로 돌아가기</a>
-  </div>
-
+  <div class="back"><a href="/">← 전체 근무일지로 돌아가기</a></div>
   </main>
 
   <footer>
     <span>청소 알바 근무일지 — 정보 제공 목적의 기록 페이지</span>
-    <nav>
+    <nav aria-label="하단 메뉴">
       <a href="guide.html">알바 잘 찾는 법</a>
+      <a href="articles.html">글 모음</a>
       <a href="about.html">사이트 소개</a>
       <a href="contact.html">문의</a>
       <a href="privacy.html">개인정보처리방침</a>
     </nav>
-    <span>마지막 기록 갱신 · 2026</span>
+    <span>마지막 기록 갱신 · <time datetime="2026-12-21">2026-12-21</time> <button type="button" class="theme-btn" aria-label="화면 밝기 전환">◐ 다크 모드</button></span>
   </footer>
 
 </div>
-
+<script src="/assets/site.js?v=20261221" defer></script>
 </body>
 </html>

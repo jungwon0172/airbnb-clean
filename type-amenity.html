@@ -4,15 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="naver-site-verification" content="5937a1cbb79c927782fd05dd93646f5d31fc7a2b" />
-<meta name="last-modified" content="2026-11-19">
-<meta name="robots" content="index, follow">
+<meta name="google-adsense-account" content="ca-pub-2557338953436433">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Mono:wght@500&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=20261221">
 <title>에어비앤비 청소 알바 비품 보충형 가이드 | 청소 알바 근무일지</title>
 <meta name="description" content="어매니티·화장지·생필품 보충이 포함된 에어비앤비 청소 알바의 재고 확인 순서, 준비물, 호스트와 맞출 기준을 정리했습니다.">
 <link rel="canonical" href="https://airbnb-clean.vercel.app/type-amenity.html">
-<meta property="og:type" content="website">
+<meta property="og:type" content="article">
 <meta property="og:title" content="에어비앤비 청소 알바 비품 보충형 가이드 | 청소 알바 근무일지">
 <meta property="og:description" content="어매니티·화장지·생필품 보충이 포함된 에어비앤비 청소 알바의 재고 확인 순서, 준비물, 호스트와 맞출 기준을 정리했습니다.">
 <meta property="og:locale" content="ko_KR">
@@ -26,465 +28,99 @@
 <meta name="twitter:title" content="에어비앤비 청소 알바 비품 보충형 가이드 | 청소 알바 근무일지">
 <meta name="twitter:description" content="어매니티·화장지·생필품 보충이 포함된 에어비앤비 청소 알바의 재고 확인 순서, 준비물, 호스트와 맞출 기준을 정리했습니다.">
 <meta name="twitter:image" content="https://airbnb-clean.vercel.app/og-image.png">
-<meta name="theme-color" content="#F6F2E9">
+<meta name="theme-color" content="#F6F2E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1E2828" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<style>
-  :root{
-    --paper: #F6F2E9;
-    --paper-deep: #EFE8D8;
-    --ink: #2B3A3A;
-    --ink-soft: #4C5F5C;
-    --brass: #B08A2E;
-    --brass-deep: #8C6C1F;
-    --sage: #7C8F82;
-    --stamp-red: #A8422F;
-    --line: #D8CFB8;
-    --card: #FFFDF7;
-  }
-  *{ box-sizing:border-box; }
-  html{ scroll-behavior:smooth; }
-  body{
-    margin:0;
-    background:var(--paper);
-    color:var(--ink);
-    font-family:'Noto Sans KR', sans-serif;
-    line-height:1.6;
-    background-image:
-      repeating-linear-gradient(0deg, transparent, transparent 34px, rgba(43,58,58,0.035) 35px);
-  }
-  .mono{ font-family:'IBM Plex Mono', monospace; }
-  .serif{ font-family:'Gowun Batang', serif; }
-
-  .wrap{ max-width:920px; margin:0 auto; padding:0 24px; }
-
-  /* HEADER */
-  header.hero{
-    border-bottom:2px solid var(--ink);
-    padding:56px 0 40px;
-    position:relative;
-  }
-  .eyebrow{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12.5px;
-    letter-spacing:.14em;
-    color:var(--brass-deep);
-    text-transform:uppercase;
-    display:flex;
-    align-items:center;
-    gap:10px;
-    margin-bottom:18px;
-  }
-  .eyebrow::before{
-    content:"";
-    width:8px;height:8px;
-    background:var(--stamp-red);
-    border-radius:50%;
-    display:inline-block;
-  }
-  h1{
-    font-family:'Gowun Batang', serif;
-    font-size:clamp(32px, 5vw, 50px);
-    line-height:1.25;
-    margin:0 0 18px;
-    font-weight:700;
-  }
-  .hero-sub{
-    max-width:560px;
-    color:var(--ink-soft);
-    font-size:16px;
-    margin-bottom:28px;
-  }
-  .stamp{
-    position:absolute;
-    bottom:44px; right:24px;
-    width:104px; height:104px;
-    border:2.5px solid var(--stamp-red);
-    border-radius:50%;
-    color:var(--stamp-red);
-    display:flex; align-items:center; justify-content:center;
-    text-align:center;
-    transform:rotate(-11deg);
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    font-weight:600;
-    letter-spacing:.06em;
-    line-height:1.35;
-    opacity:.82;
-  }
-  @media (max-width:640px){ .stamp{ display:none; } }
-
-  .meta-row{
-    display:flex; flex-wrap:wrap; gap:10px;
-  }
-  .tag{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    border:1px solid var(--line);
-    background:var(--card);
-    padding:6px 12px;
-    border-radius:2px;
-    color:var(--ink-soft);
-  }
-
-  section{ padding:52px 0; border-bottom:1px solid var(--line); }
-  section:last-of-type{ border-bottom:none; }
-
-  .section-head{
-    display:flex;
-    align-items:baseline;
-    gap:14px;
-    margin-bottom:8px;
-  }
-  .index-no{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:13px;
-    color:var(--brass-deep);
-    border:1px solid var(--brass-deep);
-    padding:2px 8px;
-  }
-  h2{
-    font-family:'Gowun Batang', serif;
-    font-size:26px;
-    margin:0;
-  }
-  .section-note{
-    color:var(--ink-soft);
-    font-size:14.5px;
-    margin:10px 0 28px;
-    max-width:640px;
-  }
-
-  /* RATE LEDGER TABLE */
-  .ledger{
-    width:100%;
-    border-collapse:collapse;
-    background:var(--card);
-    border:1px solid var(--line);
-  }
-  .ledger th, .ledger td{
-    padding:14px 16px;
-    text-align:left;
-    border-bottom:1px solid var(--line);
-    font-size:14.5px;
-  }
-  .ledger th{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11.5px;
-    letter-spacing:.08em;
-    text-transform:uppercase;
-    color:var(--ink-soft);
-    background:var(--paper-deep);
-  }
-  .ledger tr:last-child td{ border-bottom:none; }
-  .ledger td.amt{
-    font-family:'IBM Plex Mono', monospace;
-    font-weight:600;
-    color:var(--brass-deep);
-    white-space:nowrap;
-  }
-  .ledger td.region{ font-weight:600; }
-  .ledger tr:hover{ background:#FBF7EC; }
-
-  /* JOB TICKET CARDS */
-  .tickets{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:18px;
-  }
-  @media (max-width:640px){ .tickets{ grid-template-columns:1fr; } }
-  .ticket{
-    background:var(--card);
-    border:1px solid var(--line);
-    border-left:4px solid var(--sage);
-    padding:20px 20px 18px;
-    position:relative;
-    display:block;
-    text-decoration:none;
-    color:var(--ink);
-    transition:transform .15s ease, box-shadow .15s ease, border-left-color .15s ease;
-  }
-  .ticket:hover{
-    transform:translateY(-2px);
-    box-shadow:0 4px 14px rgba(43,58,58,0.08);
-    border-left-color:var(--brass);
-  }
-  .ticket h3::after{
-    content:" →";
-    color:var(--brass-deep);
-    font-family:'IBM Plex Mono', monospace;
-    font-size:14px;
-  }
-  .ticket::after{
-    content:"";
-    position:absolute;
-    left:-1px; bottom:-1px;
-    width:calc(100% + 2px);
-    height:0;
-    border-bottom:1.5px dashed var(--line);
-  }
-  .ticket h3{
-    font-family:'Gowun Batang', serif;
-    font-size:18px;
-    margin:0 0 8px;
-  }
-  .ticket p{
-    font-size:13.8px;
-    color:var(--ink-soft);
-    margin:0 0 12px;
-  }
-  .ticket-foot{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12.5px;
-    color:var(--brass-deep);
-    border-top:1px dotted var(--line);
-    padding-top:10px;
-  }
-
-  /* TIPS */
-  .tip-list{
-    counter-reset:tip;
-    display:flex;
-    flex-direction:column;
-    gap:0;
-  }
-  .tip{
-    counter-increment:tip;
-    display:grid;
-    grid-template-columns:44px 1fr;
-    gap:16px;
-    padding:18px 0;
-    border-bottom:1px solid var(--line);
-  }
-  .tip:last-child{ border-bottom:none; }
-  .tip::before{
-    content:counter(tip, decimal-leading-zero);
-    font-family:'IBM Plex Mono', monospace;
-    color:var(--brass);
-    font-size:15px;
-    padding-top:2px;
-  }
-  .tip h3{
-    margin:0 0 4px;
-    font-size:15.5px;
-    font-weight:600;
-  }
-  .tip p{
-    margin:0;
-    font-size:14px;
-    color:var(--ink-soft);
-  }
-
-  /* OUTBOUND */
-  .outbound{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:16px;
-  }
-  @media (max-width:640px){ .outbound{ grid-template-columns:1fr; } }
-  .out-card{
-    display:block;
-    background:var(--ink);
-    color:var(--paper);
-    text-decoration:none;
-    padding:22px 22px;
-    border-radius:2px;
-    transition:transform .15s ease, background .15s ease;
-  }
-  .out-card:hover{ transform:translateY(-2px); background:#243230; }
-  .out-card .name{
-    font-family:'Gowun Batang', serif;
-    font-size:19px;
-    margin-bottom:6px;
-  }
-  .out-card .desc{
-    font-size:13px;
-    color:#C9D6D1;
-  }
-  .out-card .arrow{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    color:var(--brass);
-    margin-top:14px;
-    display:inline-block;
-  }
-
-  .disclaimer{
-    background:var(--paper-deep);
-    border:1px solid var(--line);
-    padding:18px 20px;
-    font-size:13px;
-    color:var(--ink-soft);
-    margin-top:24px;
-  }
-  .disclaimer strong{ color:var(--ink); }
-
-  footer{
-    padding:36px 0 60px;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    color:var(--ink-soft);
-    display:flex;
-    justify-content:space-between;
-    flex-wrap:wrap;
-    gap:10px;
-  }
-  footer nav a{
-    color:var(--ink-soft);
-    margin-left:14px;
-    text-decoration:none;
-    border-bottom:1px dotted var(--line);
-  }
-  footer nav a:first-child{ margin-left:0; }
-  footer nav a:hover{ color:var(--brass-deep); }
-
-  .sitenav{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:16px 0;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12.5px;
-  }
-  .sitenav .brand{
-    color:var(--ink);
-    text-decoration:none;
-    font-weight:600;
-    letter-spacing:.02em;
-  }
-  .sitenav .links a{
-    color:var(--ink-soft);
-    text-decoration:none;
-    margin-left:18px;
-  }
-  .sitenav .links a:hover{ color:var(--brass-deep); }
-
-  .ad-slot{
-    margin:8px 0 0;
-    padding:8px;
-    border:1px dashed var(--line);
-    text-align:center;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px;
-    color:var(--ink-soft);
-    background:var(--paper-deep);
-    max-height:100px;
-    min-height:60px;
-    overflow:hidden;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-  }
-  .ad-slot ins{ max-height:84px; }
-
-  .faq{
-    display:flex;
-    flex-direction:column;
-    gap:0;
-  }
-  .faq-item{
-    border-bottom:1px solid var(--line);
-    padding:16px 0;
-  }
-  .faq-item:last-child{ border-bottom:none; }
-  .faq-item h3{
-    margin:0 0 6px;
-    font-size:15px;
-    font-family:'Gowun Batang', serif;
-  }
-  .faq-item p{
-    margin:0;
-    font-size:14px;
-    color:var(--ink-soft);
-  }
-
-  /* SEO-LAYOUT */
-  .sitenav .left{ display:flex; align-items:baseline; gap:18px; flex-wrap:wrap; }
-  .sitenav .left .sub{ color:var(--ink-soft); text-decoration:none; }
-  .sitenav .left .sub:hover{ color:var(--brass-deep); }
-  .crumbs{ font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--ink-soft); padding:2px 0 0; }
-  .crumbs a{ color:var(--ink-soft); text-decoration:none; border-bottom:1px dotted var(--line); }
-  .crumbs a:hover{ color:var(--brass-deep); }
-  .crumbs span{ margin:0 8px; color:var(--brass); }
-  .related{ margin-top:36px; padding-top:24px; border-top:1px solid var(--line); }
-  .related h2{ font-size:20px; margin:0 0 14px; }
-  .related ul{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-  .related a{ display:block; padding:12px 14px; background:var(--card); border:1px solid var(--line);
-    border-left:3px solid var(--sage); color:var(--ink); text-decoration:none; font-size:14px; }
-  .related a:hover{ border-left-color:var(--brass); }
-  @media (max-width:640px){ .related ul{ grid-template-columns:1fr; } }
-  .sitenav{ align-items:flex-start; gap:14px; }
-  .sitenav .links{ white-space:nowrap; flex-shrink:0; }
-  .sitenav .links a{ white-space:nowrap; }
-  @media (max-width:480px){ .sitenav .links a{ margin-left:12px; } .sitenav .left{ gap:4px 14px; } }
-  /* /SEO-LAYOUT */
-</style>
-
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2557338953436433" crossorigin="anonymous"></script>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://airbnb-clean.vercel.app/#org",
+   "name": "청소 알바 근무일지",
+   "url": "https://airbnb-clean.vercel.app/",
+   "email": "yjw2172@naver.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://airbnb-clean.vercel.app/apple-touch-icon.png"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://airbnb-clean.vercel.app/about.html#editor",
+   "name": "청소 알바 근무일지 운영자",
+   "url": "https://airbnb-clean.vercel.app/about.html"
+  },
+  {
+   "@type": "Article",
+   "@id": "https://airbnb-clean.vercel.app/type-amenity.html#main",
+   "headline": "비품 보충형",
+   "description": "어매니티·화장지·생필품 보충이 포함된 에어비앤비 청소 알바의 재고 확인 순서, 준비물, 호스트와 맞출 기준을 정리했습니다.",
+   "inLanguage": "ko-KR",
+   "url": "https://airbnb-clean.vercel.app/type-amenity.html",
+   "datePublished": "2026-11-19",
+   "dateModified": "2026-12-21",
+   "mainEntityOfPage": "https://airbnb-clean.vercel.app/type-amenity.html",
+   "author": {
+    "@type": "Person",
+    "@id": "https://airbnb-clean.vercel.app/about.html#editor",
+    "name": "청소 알바 근무일지 운영자",
+    "url": "https://airbnb-clean.vercel.app/about.html"
+   },
+   "publisher": {
+    "@id": "https://airbnb-clean.vercel.app/#org"
+   },
+   "image": [
+    "https://airbnb-clean.vercel.app/og-image.png"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
     {
-      "@type": "Organization",
-      "@id": "https://airbnb-clean.vercel.app/#org",
-      "name": "청소 알바 근무일지",
-      "url": "https://airbnb-clean.vercel.app/",
-      "email": "yjw2172@naver.com",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://airbnb-clean.vercel.app/apple-touch-icon.png"
-      }
+     "@type": "ListItem",
+     "position": 1,
+     "name": "홈",
+     "item": "https://airbnb-clean.vercel.app/"
     },
     {
-      "@type": "Article",
-      "@id": "https://airbnb-clean.vercel.app/type-amenity.html#article",
-      "headline": "비품 보충형",
-      "description": "어매니티·화장지·생필품 보충이 포함된 에어비앤비 청소 알바의 재고 확인 순서, 준비물, 호스트와 맞출 기준을 정리했습니다.",
-      "inLanguage": "ko-KR",
-      "dateModified": "2026-11-19",
-      "mainEntityOfPage": "https://airbnb-clean.vercel.app/type-amenity.html",
-      "author": {
-        "@id": "https://airbnb-clean.vercel.app/#org"
-      },
-      "publisher": {
-        "@id": "https://airbnb-clean.vercel.app/#org"
-      },
-      "image": [
-        "https://airbnb-clean.vercel.app/og-image.png"
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "홈",
-          "item": "https://airbnb-clean.vercel.app/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "비품 보충형",
-          "item": "https://airbnb-clean.vercel.app/type-amenity.html"
-        }
-      ]
+     "@type": "ListItem",
+     "position": 2,
+     "name": "비품 보충형",
+     "item": "https://airbnb-clean.vercel.app/type-amenity.html"
     }
-  ]
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "비품이 계속 없어지면 어떻게 하나요?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "게스트가 가져가는 경우가 대부분이지만, 기록이 없으면 청소자에게 의심이 갈 수 있습니다. 방문할 때마다 남은 수량을 사진으로 남기면 스스로를 보호할 수 있습니다."
+     }
+    }
+   ]
+  }
+ ]
 }
 </script>
 </head>
 <body>
-
 <div class="wrap">
+  <a class="skip" href="#main">본문 바로가기</a>
   <div class="sitenav">
     <div class="left">
       <a class="brand" href="/">청소 알바 근무일지</a>
       <a class="sub" href="guide.html">알바 잘 찾는 법</a>
+      <a class="sub" href="articles.html">글 모음</a>
+      <a class="sub" href="calculator.html">시급 계산기</a>
     </div>
     <nav class="links" aria-label="사이트 메뉴">
       <a href="about.html">사이트 소개</a>
@@ -493,30 +129,34 @@
   </div>
   <nav class="crumbs" aria-label="현재 위치"><a href="/">홈</a><span>›</span>비품 보충형</nav>
 
-  <main>
+  <main id="main">
 
-  <header class="hero" style="border-bottom:2px solid var(--ink); padding:40px 0 32px;">
+
+  <header class="hero page">
     <div class="eyebrow">업무 유형 상세 · 03</div>
-    <h1 style="font-size:clamp(28px,4vw,40px);">비품 보충형</h1>
+    <h1>비품 보충형</h1>
     <p class="hero-sub">기본 청소에 어매니티, 화장지, 생필품 리필까지 포함되는 형태입니다. 구매 자체는 대부분 호스트가 미리 해두고, 청소자는 진열·보충만 담당합니다.</p>
     <div class="meta-row">
       <span class="tag">업무 추가</span>
       <span class="tag">단가 동일~약간 상향</span>
       <span class="tag">꼼꼼함 필요</span>
     </div>
+    <p class="byline">글·정리 <a href="about.html#editor">청소 알바 근무일지 운영자</a> · 최초 작성 <time datetime="2026-11-19">2026-11-19</time> · 최종 수정 <time datetime="2026-12-21">2026-12-21</time></p>
   </header>
+<nav class="toc" aria-label="이 글의 목차"><span class="toc-label">목차</span><div class="toc-links"><a href="#s1">세부 업무 순서</a><a href="#s2">준비물</a><a href="#s3">실전 꿀팁</a><a href="#s4">비품 기준표 만들기</a><a href="#s5">재고 부족을 알리는 방법</a><a href="#s6">자주 생기는 실수</a><a href="#s7">비품 보충형 자주 묻는 질문</a></div></nav>
 
-  <section>
+
+  <section id="s1">
     <div class="section-head"><span class="index-no">01</span><h2>세부 업무 순서</h2></div>
     
-        <div class="tip-list">
+        <div class="timeline">
           <div class="tip"><div><h3>1. 재고 확인부터</h3><p>청소 시작 전 화장지, 어매니티, 커피·티백, 물 등 비치된 생필품의 남은 양을 먼저 확인합니다.</p></div></div>
           <div class="tip"><div><h3>2. 청소와 동시에 소진 품목 체크</h3><p>청소하면서 다 쓴 어매니티, 부족한 수건·휴지를 메모해두면 나중에 빠뜨리지 않고 채울 수 있습니다.</p></div></div>
           <div class="tip"><div><h3>3. 지정된 위치에 정량 배치</h3><p>숙소마다 비품을 놓는 위치와 개수 기준이 정해진 경우가 많습니다(예: 화장지 2롤, 생수 2병). 사진 매뉴얼이 있다면 그대로 맞춰 배치합니다.</p></div></div>
         </div>
       
   </section>
-  <section>
+  <section id="s2">
     <div class="section-head"><span class="index-no">02</span><h2>준비물</h2></div>
     
         <div class="tip-list">
@@ -525,7 +165,7 @@
         </div>
       
   </section>
-  <section style="border-bottom:none;">
+  <section id="s3">
     <div class="section-head"><span class="index-no">03</span><h2>실전 꿀팁</h2></div>
     
         <div class="tip-list">
@@ -535,37 +175,48 @@
       
   </section>
 
-  <!-- related:start -->
+  
+<section id="s4"><div class="section-head"><span class="index-no">04</span><h2>비품 기준표 만들기</h2></div>
+<p class="section-note">비품 보충형은 "얼마나 채워야 하는지"가 정해져 있지 않으면 매번 호스트와 확인하느라 시간이 늘어납니다. 첫 근무 때 아래 같은 기준표를 호스트와 함께 만들어 두면 다음부터는 표만 보고 채우면 됩니다.</p>
+<div class="table-wrap"><table class="ledger plain"><thead><tr><th>품목</th><th>비치 위치</th><th>기준 수량</th><th>보충 기준</th></tr></thead><tbody><tr><td data-label="품목">화장지</td><td data-label="비치 위치">화장실 수납장</td><td data-label="기준 수량">걸이 1 + 여분 2롤</td><td data-label="보충 기준">여분 1롤 이하일 때</td></tr><tr><td data-label="품목">수건</td><td data-label="비치 위치">침대 위 또는 선반</td><td data-label="기준 수량">인원수 × 2장</td><td data-label="보충 기준">매 체크인</td></tr><tr><td data-label="품목">샴푸·바디워시</td><td data-label="비치 위치">욕실 선반</td><td data-label="기준 수량">펌프형 각 1개</td><td data-label="보충 기준">1/3 이하일 때 리필</td></tr><tr><td data-label="품목">생수</td><td data-label="비치 위치">냉장고</td><td data-label="기준 수량">2병</td><td data-label="보충 기준">매 체크인</td></tr><tr><td data-label="품목">커피·티백</td><td data-label="비치 위치">주방 트레이</td><td data-label="기준 수량">각 4개</td><td data-label="보충 기준">2개 이하일 때</td></tr><tr><td data-label="품목">쓰레기봉투</td><td data-label="비치 위치">싱크대 아래</td><td data-label="기준 수량">종량제 2장</td><td data-label="보충 기준">매 체크인</td></tr></tbody></table></div>
+<p class="body">수량은 예시이며 숙소마다 다릅니다. 표를 사진으로 찍어 휴대폰에 저장해 두면 현장에서 바로 확인할 수 있습니다.</p>
+</section>
+<section id="s5"><div class="section-head"><span class="index-no">05</span><h2>재고 부족을 알리는 방법</h2></div>
+<p class="section-note">### 품목·남은 양·필요 수량을 한 번에 적는다
+"휴지 없어요"보다 "화장지 여분 0롤, 기준 2롤 필요 / 샴푸 1/4 남음"처럼 적으면 호스트가 바로 주문할 수 있습니다. 한 번에 모아서 보내면 호스트도 메시지를 여러 번 확인하지 않아도 됩니다.</p>
+<div class="tip-list"><div class="tip"><div><h3>다음 체크인 날짜를 함께 알린다</h3><p>다음 게스트 입실이 내일이라면 급한 품목이고, 일주일 뒤라면 여유가 있습니다. 날짜를 같이 알려 주면 호스트가 배송 일정을 맞추기 쉽습니다.</p></div></div><div class="tip"><div><h3>직접 사 오는 것은 사전 합의가 있을 때만</h3><p>급하다고 본인 돈으로 사 오면 정산 과정에서 금액이나 브랜드 문제로 갈등이 생기기 쉽습니다. "급할 때 1만원 한도로 편의점 구매 후 영수증 정산"처럼 미리 정해 둔 경우에만 직접 구매하세요.</p></div></div></div>
+</section>
+<section id="s6"><div class="section-head"><span class="index-no">06</span><h2>자주 생기는 실수</h2></div>
+<p class="section-note">### 사용하던 어매니티를 새것처럼 채운다
+반쯤 쓴 일회용 칫솔이나 비누를 그대로 두면 위생 문제로 큰 불만이 생깁니다. 개봉된 일회용품은 모두 버리고 새것으로 놓는 것이 원칙입니다.</p>
+<div class="tip-list"><div class="tip"><div><h3>유통기한을 확인하지 않는다</h3><p>커피 캡슐, 티백, 과자 같은 웰컴 간식은 오래 두면 유통기한이 지납니다. 한 달에 한 번 정도 날짜를 보고 임박한 것을 앞쪽으로 옮겨 두세요.</p></div></div><div class="tip"><div><h3>위치를 바꿔 놓는다</h3><p>게스트 안내서에 "수건은 옷장 둘째 칸"처럼 적혀 있는 숙소가 많습니다. 정리하기 편하다고 위치를 바꾸면 게스트 문의가 늘어나니 기존 배치를 그대로 지킵니다.</p></div></div></div>
+</section>
+<section id="s7"><div class="section-head"><span class="index-no">07</span><h2>비품 보충형 자주 묻는 질문</h2></div>
+<p class="section-note">Q: 비품 보충이 추가되면 단가를 더 받아야 하나요?
+A: 기록한 공고에서는 단가가 같거나 조금 높은 수준이었습니다. 보충 자체는 10~15분이면 끝나지만, 재고 확인과 보고까지 매번 하는 조건이라면 그 시간까지 넣어 시급을 계산해 보고 협의하는 것이 좋습니다.</p>
+<div class="faq-item"><h3>비품이 계속 없어지면 어떻게 하나요?</h3><p>게스트가 가져가는 경우가 대부분이지만, 기록이 없으면 청소자에게 의심이 갈 수 있습니다. 방문할 때마다 남은 수량을 사진으로 남기면 스스로를 보호할 수 있습니다.</p></div>
+</section>
+<div class="next-steps"><h2>다음 단계</h2><ul><li><a href="calculator.html"><b>시급 환산 계산기</b><span>이 공고가 최저임금 이상인지 바로 계산</span></a></li><li><a href="checklist.html"><b>첫 근무 체크리스트</b><span>출발 전·도착·마무리 단계별 확인(인쇄 가능)</span></a></li><li><a href="message-templates.html"><b>호스트 첫 메시지 템플릿</b><span>지원·범위 확인·완료 보고 문구 복사</span></a></li></ul></div>
   <div class="related">
     <h2>다른 업무 유형도 확인해 보세요</h2>
-    <ul>
-      <li><a href="type-basic.html">기본형 · 턴오버 청소</a></li>
-      <li><a href="type-laundry.html">세탁 동반형</a></li>
-      <li><a href="type-livein.html">거주형</a></li>
-      <li><a href="/#rates">지역별 시세 기록 보기</a></li>
-      <li><a href="guide.html">당근·동네알바에서 공고 찾는 법</a></li>
-    </ul>
+    <ul><li><a href="type-basic.html">기본형 · 턴오버 청소</a></li><li><a href="type-laundry.html">세탁 동반형</a></li><li><a href="type-livein.html">거주형</a></li><li><a href="/#rates">지역별 시세 기록 보기</a></li><li><a href="guide.html">당근·동네알바에서 공고 찾는 법</a></li></ul>
   </div>
-
-  <!-- related:end -->
-  <div style="margin-top:32px;">
-    <a href="/" style="font-family:'IBM Plex Mono', monospace; font-size:12.5px; color:var(--brass-deep); text-decoration:none; border-bottom:1px dotted var(--brass-deep);">← 전체 근무일지로 돌아가기</a>
-  </div>
-
+  <div class="back"><a href="/">← 전체 근무일지로 돌아가기</a></div>
   </main>
 
   <footer>
     <span>청소 알바 근무일지 — 정보 제공 목적의 기록 페이지</span>
-    <nav>
+    <nav aria-label="하단 메뉴">
       <a href="guide.html">알바 잘 찾는 법</a>
+      <a href="articles.html">글 모음</a>
       <a href="about.html">사이트 소개</a>
       <a href="contact.html">문의</a>
       <a href="privacy.html">개인정보처리방침</a>
     </nav>
-    <span>마지막 기록 갱신 · 2026</span>
+    <span>마지막 기록 갱신 · <time datetime="2026-12-21">2026-12-21</time> <button type="button" class="theme-btn" aria-label="화면 밝기 전환">◐ 다크 모드</button></span>
   </footer>
 
 </div>
-
+<script src="/assets/site.js?v=20261221" defer></script>
 </body>
 </html>

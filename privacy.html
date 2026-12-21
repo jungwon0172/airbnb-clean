@@ -4,15 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="naver-site-verification" content="5937a1cbb79c927782fd05dd93646f5d31fc7a2b" />
-<meta name="last-modified" content="2026-11-19">
-<meta name="robots" content="index, follow">
+<meta name="google-adsense-account" content="ca-pub-2557338953436433">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=IBM+Plex+Mono:wght@500&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=20261221">
 <title>개인정보처리방침 — 청소 알바 근무일지</title>
 <meta name="description" content="청소 알바 근무일지 사이트의 개인정보처리방침 및 Google AdSense 광고 쿠키 안내입니다.">
 <link rel="canonical" href="https://airbnb-clean.vercel.app/privacy.html">
-<meta property="og:type" content="website">
+<meta property="og:type" content="article">
 <meta property="og:title" content="개인정보처리방침 — 청소 알바 근무일지">
 <meta property="og:description" content="청소 알바 근무일지 사이트의 개인정보처리방침 및 Google AdSense 광고 쿠키 안내입니다.">
 <meta property="og:locale" content="ko_KR">
@@ -26,437 +28,69 @@
 <meta name="twitter:title" content="개인정보처리방침 — 청소 알바 근무일지">
 <meta name="twitter:description" content="청소 알바 근무일지 사이트의 개인정보처리방침 및 Google AdSense 광고 쿠키 안내입니다.">
 <meta name="twitter:image" content="https://airbnb-clean.vercel.app/og-image.png">
-<meta name="theme-color" content="#F6F2E9">
+<meta name="theme-color" content="#F6F2E9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1E2828" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<style>
-  :root{
-    --paper: #F6F2E9;
-    --paper-deep: #EFE8D8;
-    --ink: #2B3A3A;
-    --ink-soft: #4C5F5C;
-    --brass: #B08A2E;
-    --brass-deep: #8C6C1F;
-    --sage: #7C8F82;
-    --stamp-red: #A8422F;
-    --line: #D8CFB8;
-    --card: #FFFDF7;
-  }
-  *{ box-sizing:border-box; }
-  html{ scroll-behavior:smooth; }
-  body{
-    margin:0;
-    background:var(--paper);
-    color:var(--ink);
-    font-family:'Noto Sans KR', sans-serif;
-    line-height:1.6;
-    background-image:
-      repeating-linear-gradient(0deg, transparent, transparent 34px, rgba(43,58,58,0.035) 35px);
-  }
-  .mono{ font-family:'IBM Plex Mono', monospace; }
-  .serif{ font-family:'Gowun Batang', serif; }
-
-  .wrap{ max-width:920px; margin:0 auto; padding:0 24px; }
-
-  /* HEADER */
-  header.hero{
-    border-bottom:2px solid var(--ink);
-    padding:56px 0 40px;
-    position:relative;
-  }
-  .eyebrow{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12.5px;
-    letter-spacing:.14em;
-    color:var(--brass-deep);
-    text-transform:uppercase;
-    display:flex;
-    align-items:center;
-    gap:10px;
-    margin-bottom:18px;
-  }
-  .eyebrow::before{
-    content:"";
-    width:8px;height:8px;
-    background:var(--stamp-red);
-    border-radius:50%;
-    display:inline-block;
-  }
-  h1{
-    font-family:'Gowun Batang', serif;
-    font-size:clamp(32px, 5vw, 50px);
-    line-height:1.25;
-    margin:0 0 18px;
-    font-weight:700;
-  }
-  .hero-sub{
-    max-width:560px;
-    color:var(--ink-soft);
-    font-size:16px;
-    margin-bottom:28px;
-  }
-  .stamp{
-    position:absolute;
-    bottom:44px; right:24px;
-    width:104px; height:104px;
-    border:2.5px solid var(--stamp-red);
-    border-radius:50%;
-    color:var(--stamp-red);
-    display:flex; align-items:center; justify-content:center;
-    text-align:center;
-    transform:rotate(-11deg);
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    font-weight:600;
-    letter-spacing:.06em;
-    line-height:1.35;
-    opacity:.82;
-  }
-  @media (max-width:640px){ .stamp{ display:none; } }
-
-  .meta-row{
-    display:flex; flex-wrap:wrap; gap:10px;
-  }
-  .tag{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    border:1px solid var(--line);
-    background:var(--card);
-    padding:6px 12px;
-    border-radius:2px;
-    color:var(--ink-soft);
-  }
-
-  section{ padding:52px 0; border-bottom:1px solid var(--line); }
-  section:last-of-type{ border-bottom:none; }
-
-  .section-head{
-    display:flex;
-    align-items:baseline;
-    gap:14px;
-    margin-bottom:8px;
-  }
-  .index-no{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:13px;
-    color:var(--brass-deep);
-    border:1px solid var(--brass-deep);
-    padding:2px 8px;
-  }
-  h2{
-    font-family:'Gowun Batang', serif;
-    font-size:26px;
-    margin:0;
-  }
-  .section-note{
-    color:var(--ink-soft);
-    font-size:14.5px;
-    margin:10px 0 28px;
-    max-width:640px;
-  }
-
-  /* RATE LEDGER TABLE */
-  .ledger{
-    width:100%;
-    border-collapse:collapse;
-    background:var(--card);
-    border:1px solid var(--line);
-  }
-  .ledger th, .ledger td{
-    padding:14px 16px;
-    text-align:left;
-    border-bottom:1px solid var(--line);
-    font-size:14.5px;
-  }
-  .ledger th{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11.5px;
-    letter-spacing:.08em;
-    text-transform:uppercase;
-    color:var(--ink-soft);
-    background:var(--paper-deep);
-  }
-  .ledger tr:last-child td{ border-bottom:none; }
-  .ledger td.amt{
-    font-family:'IBM Plex Mono', monospace;
-    font-weight:600;
-    color:var(--brass-deep);
-    white-space:nowrap;
-  }
-  .ledger td.region{ font-weight:600; }
-  .ledger tr:hover{ background:#FBF7EC; }
-
-  /* JOB TICKET CARDS */
-  .tickets{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:18px;
-  }
-  @media (max-width:640px){ .tickets{ grid-template-columns:1fr; } }
-  .ticket{
-    background:var(--card);
-    border:1px solid var(--line);
-    border-left:4px solid var(--sage);
-    padding:20px 20px 18px;
-    position:relative;
-  }
-  .ticket::after{
-    content:"";
-    position:absolute;
-    left:-1px; bottom:-1px;
-    width:calc(100% + 2px);
-    height:0;
-    border-bottom:1.5px dashed var(--line);
-  }
-  .ticket h3{
-    font-family:'Gowun Batang', serif;
-    font-size:18px;
-    margin:0 0 8px;
-  }
-  .ticket p{
-    font-size:13.8px;
-    color:var(--ink-soft);
-    margin:0 0 12px;
-  }
-  .ticket-foot{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12.5px;
-    color:var(--brass-deep);
-    border-top:1px dotted var(--line);
-    padding-top:10px;
-  }
-
-  /* TIPS */
-  .tip-list{
-    counter-reset:tip;
-    display:flex;
-    flex-direction:column;
-    gap:0;
-  }
-  .tip{
-    counter-increment:tip;
-    display:grid;
-    grid-template-columns:44px 1fr;
-    gap:16px;
-    padding:18px 0;
-    border-bottom:1px solid var(--line);
-  }
-  .tip:last-child{ border-bottom:none; }
-  .tip::before{
-    content:counter(tip, decimal-leading-zero);
-    font-family:'IBM Plex Mono', monospace;
-    color:var(--brass);
-    font-size:15px;
-    padding-top:2px;
-  }
-  .tip h3{
-    margin:0 0 4px;
-    font-size:15.5px;
-    font-weight:600;
-  }
-  .tip p{
-    margin:0;
-    font-size:14px;
-    color:var(--ink-soft);
-  }
-
-  /* OUTBOUND */
-  .outbound{
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:16px;
-  }
-  @media (max-width:640px){ .outbound{ grid-template-columns:1fr; } }
-  .out-card{
-    display:block;
-    background:var(--ink);
-    color:var(--paper);
-    text-decoration:none;
-    padding:22px 22px;
-    border-radius:2px;
-    transition:transform .15s ease, background .15s ease;
-  }
-  .out-card:hover{ transform:translateY(-2px); background:#243230; }
-  .out-card .name{
-    font-family:'Gowun Batang', serif;
-    font-size:19px;
-    margin-bottom:6px;
-  }
-  .out-card .desc{
-    font-size:13px;
-    color:#C9D6D1;
-  }
-  .out-card .arrow{
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    color:var(--brass);
-    margin-top:14px;
-    display:inline-block;
-  }
-
-  .disclaimer{
-    background:var(--paper-deep);
-    border:1px solid var(--line);
-    padding:18px 20px;
-    font-size:13px;
-    color:var(--ink-soft);
-    margin-top:24px;
-  }
-  .disclaimer strong{ color:var(--ink); }
-
-  footer{
-    padding:36px 0 60px;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12px;
-    color:var(--ink-soft);
-    display:flex;
-    justify-content:space-between;
-    flex-wrap:wrap;
-    gap:10px;
-  }
-  footer nav a{
-    color:var(--ink-soft);
-    margin-left:14px;
-    text-decoration:none;
-    border-bottom:1px dotted var(--line);
-  }
-  footer nav a:first-child{ margin-left:0; }
-  footer nav a:hover{ color:var(--brass-deep); }
-
-  .sitenav{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding:16px 0;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:12.5px;
-  }
-  .sitenav .brand{
-    color:var(--ink);
-    text-decoration:none;
-    font-weight:600;
-    letter-spacing:.02em;
-  }
-  .sitenav .links a{
-    color:var(--ink-soft);
-    text-decoration:none;
-    margin-left:18px;
-  }
-  .sitenav .links a:hover{ color:var(--brass-deep); }
-
-  .ad-slot{
-    margin:8px 0 0;
-    padding:10px;
-    border:1px dashed var(--line);
-    text-align:center;
-    font-family:'IBM Plex Mono', monospace;
-    font-size:11px;
-    color:var(--ink-soft);
-    background:var(--paper-deep);
-  }
-
-  .faq{
-    display:flex;
-    flex-direction:column;
-    gap:0;
-  }
-  .faq-item{
-    border-bottom:1px solid var(--line);
-    padding:16px 0;
-  }
-  .faq-item:last-child{ border-bottom:none; }
-  .faq-item h3{
-    margin:0 0 6px;
-    font-size:15px;
-    font-family:'Gowun Batang', serif;
-  }
-  .faq-item p{
-    margin:0;
-    font-size:14px;
-    color:var(--ink-soft);
-  }
-
-  /* SEO-LAYOUT */
-  .sitenav .left{ display:flex; align-items:baseline; gap:18px; flex-wrap:wrap; }
-  .sitenav .left .sub{ color:var(--ink-soft); text-decoration:none; }
-  .sitenav .left .sub:hover{ color:var(--brass-deep); }
-  .crumbs{ font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--ink-soft); padding:2px 0 0; }
-  .crumbs a{ color:var(--ink-soft); text-decoration:none; border-bottom:1px dotted var(--line); }
-  .crumbs a:hover{ color:var(--brass-deep); }
-  .crumbs span{ margin:0 8px; color:var(--brass); }
-  .related{ margin-top:36px; padding-top:24px; border-top:1px solid var(--line); }
-  .related h2{ font-size:20px; margin:0 0 14px; }
-  .related ul{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-  .related a{ display:block; padding:12px 14px; background:var(--card); border:1px solid var(--line);
-    border-left:3px solid var(--sage); color:var(--ink); text-decoration:none; font-size:14px; }
-  .related a:hover{ border-left-color:var(--brass); }
-  @media (max-width:640px){ .related ul{ grid-template-columns:1fr; } }
-  .sitenav{ align-items:flex-start; gap:14px; }
-  .sitenav .links{ white-space:nowrap; flex-shrink:0; }
-  .sitenav .links a{ white-space:nowrap; }
-  @media (max-width:480px){ .sitenav .links a{ margin-left:12px; } .sitenav .left{ gap:4px 14px; } }
-  /* /SEO-LAYOUT */
-</style>
-
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2557338953436433" crossorigin="anonymous"></script>
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://airbnb-clean.vercel.app/#org",
+   "name": "청소 알바 근무일지",
+   "url": "https://airbnb-clean.vercel.app/",
+   "email": "yjw2172@naver.com",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://airbnb-clean.vercel.app/apple-touch-icon.png"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://airbnb-clean.vercel.app/privacy.html#main",
+   "name": "개인정보처리방침",
+   "description": "청소 알바 근무일지 사이트의 개인정보처리방침 및 Google AdSense 광고 쿠키 안내입니다.",
+   "inLanguage": "ko-KR",
+   "url": "https://airbnb-clean.vercel.app/privacy.html",
+   "dateModified": "2026-12-21",
+   "isPartOf": {
+    "@id": "https://airbnb-clean.vercel.app/#website"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
     {
-      "@type": "Organization",
-      "@id": "https://airbnb-clean.vercel.app/#org",
-      "name": "청소 알바 근무일지",
-      "url": "https://airbnb-clean.vercel.app/",
-      "email": "yjw2172@naver.com",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://airbnb-clean.vercel.app/apple-touch-icon.png"
-      }
+     "@type": "ListItem",
+     "position": 1,
+     "name": "홈",
+     "item": "https://airbnb-clean.vercel.app/"
     },
     {
-      "@type": "WebPage",
-      "@id": "https://airbnb-clean.vercel.app/privacy.html#page",
-      "url": "https://airbnb-clean.vercel.app/privacy.html",
-      "name": "개인정보처리방침 — 청소 알바 근무일지",
-      "description": "청소 알바 근무일지 사이트의 개인정보처리방침 및 Google AdSense 광고 쿠키 안내입니다.",
-      "inLanguage": "ko-KR",
-      "dateModified": "2026-11-19",
-      "isPartOf": {
-        "@id": "https://airbnb-clean.vercel.app/#website"
-      }
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "홈",
-          "item": "https://airbnb-clean.vercel.app/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "개인정보처리방침",
-          "item": "https://airbnb-clean.vercel.app/privacy.html"
-        }
-      ]
+     "@type": "ListItem",
+     "position": 2,
+     "name": "개인정보처리방침",
+     "item": "https://airbnb-clean.vercel.app/privacy.html"
     }
-  ]
+   ]
+  }
+ ]
 }
 </script>
 </head>
 <body>
-
 <div class="wrap">
+  <a class="skip" href="#main">본문 바로가기</a>
   <div class="sitenav">
     <div class="left">
       <a class="brand" href="/">청소 알바 근무일지</a>
       <a class="sub" href="guide.html">알바 잘 찾는 법</a>
+      <a class="sub" href="articles.html">글 모음</a>
+      <a class="sub" href="calculator.html">시급 계산기</a>
     </div>
     <nav class="links" aria-label="사이트 메뉴">
       <a href="about.html">사이트 소개</a>
@@ -465,22 +99,26 @@
   </div>
   <nav class="crumbs" aria-label="현재 위치"><a href="/">홈</a><span>›</span>개인정보처리방침</nav>
 
-  <main>
+  <main id="main">
 
-  <header class="hero" style="border-bottom:2px solid var(--ink); padding:40px 0 32px;">
+
+  <header class="hero page">
     <div class="eyebrow">정책 문서</div>
-    <h1 style="font-size:clamp(28px,4vw,40px);">개인정보처리방침</h1>
+    <h1>개인정보처리방침</h1>
     <p class="hero-sub">본 방침은 청소 알바 근무일지(이하 '사이트')가 수집하는 정보와 이용 목적, 광고 서비스 운영 방식을 안내합니다. 시행일: 2026년 7월 29일</p>
+    <p class="byline">글·정리 <a href="about.html#editor">청소 알바 근무일지 운영자</a> · 최초 작성 <time datetime="2026-11-19">2026-11-19</time> · 최종 수정 <time datetime="2026-12-21">2026-12-21</time></p>
   </header>
+<nav class="toc" aria-label="이 글의 목차"><span class="toc-label">목차</span><div class="toc-links"><a href="#s1">수집하는 정보</a><a href="#s2">쿠키 및 광고(Google AdSense)</a><a href="#s3">정보 이용 목적</a><a href="#s4">정보 보관 및 파기</a><a href="#s5">방침 변경</a><a href="#s6">브라우저에 저장되는 정보 (localStorage)</a><a href="#s7">쿠키 동의와 광고 맞춤 설정</a><a href="#s8">외부 링크</a><a href="#s9">개정 이력</a></div></nav>
 
-  <section>
+
+  <section id="s1">
     <div class="section-head"><span class="index-no">01</span><h2>수집하는 정보</h2></div>
-    <p class="section-note" style="max-width:680px;">사이트는 회원가입이나 로그인 기능을 제공하지 않으며, 이름·연락처 등 개인 식별 정보를 직접 수집하지 않습니다. 문의 메일을 보낸 경우 해당 이메일 주소와 문의 내용만 답변 목적으로 보관됩니다.</p>
+    <p class="section-note">사이트는 회원가입이나 로그인 기능을 제공하지 않으며, 이름·연락처 등 개인 식별 정보를 직접 수집하지 않습니다. 문의 메일을 보낸 경우 해당 이메일 주소와 문의 내용만 답변 목적으로 보관됩니다.</p>
   </section>
 
-  <section>
+  <section id="s2">
     <div class="section-head"><span class="index-no">02</span><h2>쿠키 및 광고(Google AdSense)</h2></div>
-    <p class="section-note" style="max-width:680px;">본 사이트는 Google AdSense를 통해 광고를 게재합니다. Google 및 제3자 공급업체는 쿠키를 사용하여 사용자의 과거 사이트 방문 기록을 바탕으로 광고를 게재할 수 있습니다.</p>
+    <p class="section-note">본 사이트는 Google AdSense를 통해 광고를 게재합니다. Google 및 제3자 공급업체는 쿠키를 사용하여 사용자의 과거 사이트 방문 기록을 바탕으로 광고를 게재할 수 있습니다.</p>
     <div class="tip-list">
       <div class="tip"><div><h3>Google 광고 쿠키 사용</h3><p>Google은 광고 쿠키를 사용하여 사용자가 본 사이트 및 인터넷 상의 다른 사이트를 방문한 기록을 기반으로 광고를 게재합니다.</p></div></div>
       <div class="tip"><div><h3>맞춤 광고 해제</h3><p>사용자는 <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google 광고 설정 페이지</a>에서 맞춤 광고를 해제할 수 있습니다.</p></div></div>
@@ -488,35 +126,54 @@
     </div>
   </section>
 
-  <section>
+  <section id="s3">
     <div class="section-head"><span class="index-no">03</span><h2>정보 이용 목적</h2></div>
-    <p class="section-note" style="max-width:680px;">수집된 최소한의 정보(문의 메일 등)는 문의 응대 목적으로만 사용되며, 제3자에게 제공되지 않습니다. 광고 관련 데이터 처리는 전적으로 Google의 정책을 따릅니다.</p>
+    <p class="section-note">수집된 최소한의 정보(문의 메일 등)는 문의 응대 목적으로만 사용되며, 제3자에게 제공되지 않습니다. 광고 관련 데이터 처리는 전적으로 Google의 정책을 따릅니다.</p>
   </section>
 
-  <section>
+  <section id="s4">
     <div class="section-head"><span class="index-no">04</span><h2>정보 보관 및 파기</h2></div>
-    <p class="section-note" style="max-width:680px;">문의 메일은 답변 완료 후 합리적인 기간 내에 삭제됩니다. 사이트는 별도의 서버 데이터베이스에 사용자 정보를 저장하지 않는 정적 웹페이지로 운영됩니다.</p>
+    <p class="section-note">문의 메일은 답변 완료 후 합리적인 기간 내에 삭제됩니다. 사이트는 별도의 서버 데이터베이스에 사용자 정보를 저장하지 않는 정적 웹페이지로 운영됩니다.</p>
   </section>
 
-  <section style="border-bottom:none;">
+  <section id="s5">
     <div class="section-head"><span class="index-no">05</span><h2>방침 변경</h2></div>
-    <p class="section-note" style="max-width:680px;">본 방침은 법령 또는 서비스 변경에 따라 수정될 수 있으며, 변경 시 본 페이지를 통해 고지합니다. 문의 사항은 <a href="contact.html">문의 페이지</a>를 이용해 주세요.</p>
+    <p class="section-note">본 방침은 법령 또는 서비스 변경에 따라 수정될 수 있으며, 변경 시 본 페이지를 통해 고지합니다. 문의 사항은 <a href="contact.html">문의 페이지</a>를 이용해 주세요.</p>
   </section>
 
+  
+<section id="s6"><div class="section-head"><span class="index-no">06</span><h2>브라우저에 저장되는 정보 (localStorage)</h2></div>
+<p class="section-note">사이트의 일부 기능은 편의를 위해 방문자의 브라우저 안(localStorage)에만 값을 저장합니다. 이 값은 서버로 전송되지 않으며, 운영자가 볼 수 없습니다.</p>
+<div class="table-wrap"><table class="ledger plain"><thead><tr><th>저장 항목</th><th>쓰이는 곳</th><th>저장 내용</th></tr></thead><tbody><tr><td data-label="저장 항목">theme</td><td data-label="쓰이는 곳">모든 페이지</td><td data-label="저장 내용">다크 모드·라이트 모드 선택값</td></tr><tr><td data-label="저장 항목">chk:페이지 주소</td><td data-label="쓰이는 곳">체크리스트</td><td data-label="저장 내용">체크한 항목의 번호</td></tr></tbody></table></div>
+<p class="body">시급 환산 계산기에 입력한 숫자는 저장하지 않으며, 페이지를 닫으면 사라집니다. 저장된 값은 브라우저 설정에서 사이트 데이터를 삭제하면 지워집니다.</p>
+</section>
+<section id="s7"><div class="section-head"><span class="index-no">07</span><h2>쿠키 동의와 광고 맞춤 설정</h2></div>
+<p class="section-note">Google은 광고 게재와 측정을 위해 쿠키 등 기기 식별 정보를 사용할 수 있습니다. 유럽경제지역(EEA), 영국, 스위스에서 접속하는 방문자에게는 Google 인증 동의 관리 플랫폼(CMP)을 통해 동의 여부를 묻는 안내가 표시될 수 있으며, 동의하지 않으면 맞춤형이 아닌 광고가 게재될 수 있습니다. 방문자는 언제든 <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">Google 광고 설정<span class="ext" aria-label="(새 창)">↗</span></a>에서 맞춤 광고를 끌 수 있고, Google이 데이터를 사용하는 방식은 <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google 파트너 사이트 데이터 사용 안내<span class="ext" aria-label="(새 창)">↗</span></a>에서 확인할 수 있습니다.</p>
+</section>
+<section id="s8"><div class="section-head"><span class="index-no">08</span><h2>외부 링크</h2></div>
+<p class="section-note">사이트에는 당근 알바, 동네알바, 공공기관 사이트 등 외부 링크가 있습니다. 외부 사이트에서의 정보 수집은 해당 사이트의 개인정보처리방침을 따릅니다.</p>
+</section>
+<section id="s9"><div class="section-head"><span class="index-no">09</span><h2>개정 이력</h2></div>
+<p class="section-note">| 날짜 | 내용 |
+| 2026-07-29 | 최초 시행 |
+| 2026-12-21 | 브라우저 저장 정보(localStorage), 쿠키 동의, 외부 링크 항목 추가 |</p>
+</section>
+  <div class="back"><a href="/">← 전체 근무일지로 돌아가기</a></div>
   </main>
 
   <footer>
     <span>청소 알바 근무일지 — 정보 제공 목적의 기록 페이지</span>
-    <nav>
+    <nav aria-label="하단 메뉴">
       <a href="guide.html">알바 잘 찾는 법</a>
+      <a href="articles.html">글 모음</a>
       <a href="about.html">사이트 소개</a>
       <a href="contact.html">문의</a>
       <a href="privacy.html">개인정보처리방침</a>
     </nav>
-    <span>마지막 기록 갱신 · 2026</span>
+    <span>마지막 기록 갱신 · <time datetime="2026-12-21">2026-12-21</time> <button type="button" class="theme-btn" aria-label="화면 밝기 전환">◐ 다크 모드</button></span>
   </footer>
 
 </div>
-
+<script src="/assets/site.js?v=20261221" defer></script>
 </body>
 </html>
