@@ -615,3 +615,15 @@ header.hero .stamp{ bottom:auto; top:48px; }
   .ledger-book .ledger td:nth-child(3){ white-space:nowrap; }
 }
 .badge.ok{ color:#4E7A5C; border-color:#4E7A5C; } :root[data-theme="dark"] .badge.ok{ color:#9CC5A6; border-color:#9CC5A6; } @media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .badge.ok{ color:#9CC5A6; border-color:#9CC5A6; } }
+/* 다크 모드 버튼: 상단 메뉴 */
+.sitenav .theme-btn{ font-family:'IBM Plex Mono', monospace; font-size:12px; margin-left:16px; padding:3px 9px; border-radius:2px; vertical-align:1px; }
+.sitenav .theme-btn:hover{ border-color:var(--brass); color:var(--brass-deep); }
+.theme-btn .t-light{ display:none; }
+:root[data-theme="dark"] .theme-btn .t-dark{ display:none; }
+:root[data-theme="dark"] .theme-btn .t-light{ display:inline; }
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]) .theme-btn .t-dark{ display:none; }
+  :root:not([data-theme="light"]) .theme-btn .t-light{ display:inline; }
+}
+@media (max-width:480px){ .sitenav .theme-btn{ margin-left:10px; padding:2px 6px; } }
+@media print{ .theme-btn{ display:none !important; } }
